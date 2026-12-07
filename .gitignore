@@ -1,3 +1,4 @@
-﻿global-market-monitor.html
+global-market-monitor.html
 __pycache__/
 *.tmp
+logs/

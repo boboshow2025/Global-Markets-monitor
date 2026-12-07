@@ -6,12 +6,29 @@ set "PYEXE=python"
 set "AUTO_PUSH=1"
 
 cd /d "%REPO%" || exit /b 1
+set PYTHONUTF8=1
+set PYTHONIOENCODING=utf-8
 
-echo [%date% %time%] start
+REM Log every run to logs\corr_YYYYMMDD.log (logs\ is git-ignored)
+if not exist logs mkdir logs
+for /f %%i in ('powershell -NoProfile -Command "Get-Date -Format yyyyMMdd"') do set TODAY=%%i
+set "LOG=logs\corr_%TODAY%.log"
+call :main >> "%LOG%" 2>&1
+endlocal
+exit /b
 
-REM 1) pre-open signal
+:main
+echo.
+echo ===== [%date% %time%] start =====
+
+REM 1) pre-open signal (one retry after 60 s: TWSE / Yahoo sometimes time out)
 "%PYEXE%" market_corr.py --out "data\correlations.json"
-if errorlevel 1 echo [warn] market_corr failed, keeping previous correlations.json
+if errorlevel 1 (
+    echo [warn] market_corr failed, retry in 60 s
+    ping -n 61 127.0.0.1 >nul
+    "%PYEXE%" market_corr.py --out "data\correlations.json"
+    if errorlevel 1 echo [warn] market_corr failed again, keeping previous correlations.json
+)
 
 REM 2) panic gauge (VIX / foreign futures short / margin)
 "%PYEXE%" panic_gauge.py --out "data\panic.json"
@@ -24,7 +41,7 @@ set /a LOCKWAIT=0
 :waitlock
 if exist ".git\index.lock" if %LOCKWAIT% lss 30 (
     set /a LOCKWAIT+=1
-    timeout /t 5 /nobreak >nul
+    ping -n 6 127.0.0.1 >nul
     goto waitlock
 )
 
@@ -40,5 +57,5 @@ if "%AUTO_PUSH%"=="1" (
     )
 )
 
-echo [%date% %time%] done
-endlocal
+echo ===== [%date% %time%] done =====
+exit /b 0
