@@ -572,7 +572,10 @@ def _fetch_stooq(symbol: str) -> pd.Series:
     return df.set_index("Date")["Close"].sort_index()
 
 
-def load_market(verbose: bool) -> pd.DataFrame:
+def load_market(verbose: bool, cache: Path | None = None) -> pd.DataFrame:
+    """抓美股／匯率／債券。成功抓到的存進 cache（data/market_cache.csv）；
+    某一檔兩個來源都抓不到時改用快取的舊資料，並記在 df.attrs["cached"]（{key: 快取最新日}），
+    讓網頁註明「沿用舊資料」，台股端的外資、期貨照常更新。"""
     frames: dict[str, pd.Series] = {}
     try:
         import yfinance as yf
@@ -600,10 +603,40 @@ def load_market(verbose: bool) -> pd.DataFrame:
         except Exception as exc:  # noqa: BLE001
             if verbose:
                 print(f"[warn] {key}（{name}）兩個來源都抓不到：{exc}")
+    for k in list(frames):
+        s_ = frames[k]
+        s_.index = pd.to_datetime(s_.index).tz_localize(None).normalize()
+        frames[k] = s_[~s_.index.duplicated(keep="last")]
+    cached: dict[str, str] = {}
+    if cache is not None:
+        old = pd.DataFrame()
+        if cache.exists():
+            try:
+                old = pd.read_csv(cache, parse_dates=["date"]).set_index("date").sort_index()
+            except Exception as exc:  # noqa: BLE001
+                if verbose:
+                    print(f"[cache] 讀取 {cache} 失敗：{exc}")
+        for key, name, *_ in MARKET:
+            if key not in frames and key in old.columns and old[key].notna().sum() > 100:
+                frames[key] = old[key].dropna()
+                cached[key] = frames[key].index[-1].strftime("%Y-%m-%d")
+                if verbose:
+                    print(f"[cache] {key}（{name}）抓不到，沿用快取（最新 {cached[key]}）")
+        try:
+            new = pd.DataFrame({k: v for k, v in frames.items() if k not in cached})
+            merged = new.combine_first(old) if len(old) else new
+            merged.index.name = "date"
+            if len(merged):
+                tmp = cache.with_suffix(".tmp")
+                merged.sort_index().to_csv(tmp, float_format="%.6g")
+                tmp.replace(cache)
+        except Exception as exc:  # noqa: BLE001
+            if verbose:
+                print(f"[cache] 寫入 {cache} 失敗：{exc}")
     if "SOX" not in frames:
-        raise RuntimeError("費半抓不到，核心訊號無法計算")
+        raise RuntimeError("費半抓不到（也沒有快取），核心訊號無法計算")
     df = pd.DataFrame(frames).sort_index()
-    df.index = pd.to_datetime(df.index).tz_localize(None).normalize()
+    df.attrs["cached"] = cached
     return df
 
 
@@ -756,6 +789,12 @@ def build_payload(mk: pd.DataFrame, taiex: pd.Series, flow: pd.Series,
     # 外資確認
     flow_info = None
     notes = []
+    cached = mk.attrs.get("cached") or {}
+    if cached:
+        names = dict((m[0], m[1]) for m in MARKET)
+        items = "、".join(f"{names.get(k, k)}（{v[5:].replace('-', '/')}）" for k, v in cached.items())
+        notes.append(f"美股／匯率資料抓不到，沿用上次資料：{items}"
+                     + ("；燈號仍是依這份舊資料，請以台股端數字為主。" if "SOX" in cached else "。"))
     if len(flow):
         f1 = float(flow.iloc[-1])
         f5 = float(flow.tail(5).sum())
@@ -932,7 +971,7 @@ def main() -> int:
         else:
             taiex = fetch_taiex_twse(data_dir / "taiex_twse.csv", verbose)
             taiex_src = "twse"
-            mk = load_market(verbose)
+            mk = load_market(verbose, data_dir / "market_cache.csv")
             if len(taiex) < 200:
                 if "TWII" not in mk:
                     raise RuntimeError("台股資料兩個來源都抓不到")
