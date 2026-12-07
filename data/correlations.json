@@ -1,17 +1,17 @@
 {
  "schema": 2,
- "sig": "bg2|2026-12-04|2026-12-07|twse|2026-12-07|20261207",
- "generated_at": "2026-12-07T22:17:55+08:00",
- "us_date": "2026-12-04",
+ "sig": "bg2|2026-12-07|2026-12-07|twse|2026-12-07|20261208",
+ "generated_at": "2026-12-08T06:30:16+08:00",
+ "us_date": "2026-12-07",
  "tw_last_date": "2026-12-07",
  "tw_last_close": 38886.28,
  "tw_last_pct": -5.07,
- "fresh": false,
- "overall": "watch",
- "overall_text": "偏空",
- "action": "保守操作，新倉等盤中確認",
- "driver": "sox",
- "z_used": -1.47,
+ "fresh": true,
+ "overall": "calm",
+ "overall_text": "中性",
+ "action": "照原計畫",
+ "driver": "night",
+ "z_used": -0.36,
  "thresholds": {
   "watch": -1.0,
   "alert": -2.0,
@@ -21,28 +21,28 @@
   {
    "key": "SOX",
    "label": "費城半導體",
-   "sub": "美股 12/04 收盤",
-   "value": 9362.48,
-   "pct": -6.4,
-   "z": -1.47,
-   "state": "watch",
-   "used": true,
+   "sub": "美股 12/07 收盤",
+   "value": 8991.85,
+   "pct": -3.96,
+   "z": -0.86,
+   "state": "calm",
+   "used": false,
    "rule": "台股隔日報酬與費半隔夜漲跌的相關最高。z 分數＝今天的漲跌是近 60 日波動的幾倍。"
   },
   {
    "key": "NIGHT",
    "label": "台指期夜盤",
    "sub": "近月 202612",
-   "value": 40698.0,
-   "pct": null,
-   "z": null,
-   "chg": null,
-   "ref": 40682.0,
-   "state": "unknown",
-   "used": false,
-   "date": "20261207",
-   "stale": true,
-   "rule": "期交所開盤前公布的是更早一場夜盤（台股收盤前已結束），不能用來判斷今天，燈號改看費半。"
+   "value": 38534.0,
+   "pct": -0.97,
+   "z": -0.36,
+   "chg": -377.0,
+   "ref": 38911.0,
+   "state": "calm",
+   "used": true,
+   "date": "20261208",
+   "stale": false,
+   "rule": "夜盤收在美股收盤之後，已經消化美股的影響，是開盤前最直接的指標。以台股近 60 日波動換算 z 分數。"
   }
  ],
  "flow": {
@@ -51,13 +51,13 @@
   "sum5": -160.5,
   "z": 0.37,
   "night": {
-   "date": "2026-12-07",
-   "tx_net": 1548,
-   "tx_long": 30712,
-   "tx_short": 29164,
-   "mtx_net": 1341,
-   "net_equiv": 1883,
-   "fresh": false
+   "date": "2026-12-08",
+   "tx_net": 1817,
+   "tx_long": 25874,
+   "tx_short": 24057,
+   "mtx_net": -306,
+   "net_equiv": 1740,
+   "fresh": true
   },
   "fut": {
    "date": "2026-12-07",
@@ -75,56 +75,56 @@
   {
    "key": "USDTWD",
    "label": "新台幣 5 日",
-   "value": 32.95,
-   "metric": -0.1,
+   "value": 32.97,
+   "metric": -0.07,
    "unit": "%",
-   "z": -0.83,
+   "z": -0.77,
    "state": "calm",
    "note": "美元/台幣；正值＝台幣貶值"
   },
   {
    "key": "DXY",
    "label": "美元指數 5 日",
-   "value": 104.69,
-   "metric": 0.28,
+   "value": 104.65,
+   "metric": 0.25,
    "unit": "%",
-   "z": -0.32,
+   "z": -0.39,
    "state": "calm"
   },
   {
    "key": "BRENT",
    "label": "布蘭特 5 日",
-   "value": 92.29,
-   "metric": -3.52,
+   "value": 89.44,
+   "metric": -6.5,
    "unit": "%",
-   "z": -0.52,
+   "z": -1.0,
    "state": "calm"
   },
   {
    "key": "US10Y",
    "label": "美10Y 單日",
-   "value": 5.02,
-   "metric": -0.6,
+   "value": 5.0,
+   "metric": -1.8,
    "unit": "bp",
-   "z": -0.12,
+   "z": -0.33,
    "state": "calm"
   },
   {
    "key": "USDJPY",
    "label": "美元/日圓 5 日",
-   "value": 160.43,
-   "metric": 0.54,
+   "value": 160.32,
+   "metric": 0.47,
    "unit": "%",
-   "z": 0.3,
+   "z": 0.21,
    "state": "calm"
   },
   {
    "key": "SPREAD",
    "label": "布蘭特−WTI",
-   "value": 8.9,
-   "metric": 8.9,
+   "value": 8.21,
+   "metric": 8.21,
    "unit": "美元",
-   "z": -0.1,
+   "z": -0.31,
    "state": "calm"
   }
  ],
@@ -132,10 +132,10 @@
   "外資台指期淨空單減少 6,608 口，空方在回補。"
  ],
  "backtest": {
-  "n": 470,
-  "start": "2025-01-23",
+  "n": 468,
+  "start": "2025-01-27",
   "base": {
-   "avg": 0.06,
+   "avg": 0.08,
    "down_pct": 45.0
   },
   "buckets": [
@@ -151,18 +151,18 @@
    {
     "state": "watch",
     "label": "偏空",
-    "n": 57,
-    "avg": -1.44,
-    "median": -0.79,
+    "n": 56,
+    "avg": -1.41,
+    "median": -0.78,
     "down_pct": 82.0,
-    "worse_than_1pct": 46.0
+    "worse_than_1pct": 45.0
    },
    {
     "state": "calm",
     "label": "中性",
-    "n": 325,
-    "avg": 0.21,
-    "median": 0.26,
+    "n": 324,
+    "avg": 0.23,
+    "median": 0.27,
     "down_pct": 40.0,
     "worse_than_1pct": 17.0
    },
@@ -179,7 +179,7 @@
  },
  "live": {
   "n": 35,
-  "pending": 0,
+  "pending": 1,
   "buckets": [
    {
     "state": "alert",
@@ -211,6 +211,12 @@
    }
   ],
   "recent": [
+   {
+    "us_date": "2026-12-07",
+    "state": "calm",
+    "target": null,
+    "ret": null
+   },
    {
     "us_date": "2026-12-04",
     "state": "calm",
@@ -264,12 +270,6 @@
     "state": "up",
     "target": "2026-11-24",
     "ret": 8.99
-   },
-   {
-    "us_date": "2026-11-20",
-    "state": "alert",
-    "target": "2026-11-23",
-    "ret": 2.16
    }
   ]
  },
