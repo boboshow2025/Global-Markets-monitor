@@ -1,4 +1,7 @@
 @echo off
+REM Use the real Python even if PATH / app aliases change ("Python was not found", 2026-12-09)
+set "PYDIR=%LOCALAPPDATA%\Python\pythoncore-3.14-64"
+if exist "%PYDIR%\python.exe" set "PATH=%PYDIR%;%PYDIR%\Scripts;%LOCALAPPDATA%\Python\bin;%PATH%"
 REM Panic gauge only (VIX / foreign futures short / margin / maintenance ratio) + push.
 REM Called at the end of stock-screener\run_margin.bat (~22:00), after per-stock margin data is in prices.db,
 REM so the maintenance ratio shows the same day instead of waiting for the next morning run.

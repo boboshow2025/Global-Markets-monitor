@@ -1,4 +1,7 @@
 @echo off
+REM Use the real Python even if PATH / app aliases change ("Python was not found", 2026-12-09)
+set "PYDIR=%LOCALAPPDATA%\Python\pythoncore-3.14-64"
+if exist "%PYDIR%\python.exe" set "PATH=%PYDIR%;%PYDIR%\Scripts;%LOCALAPPDATA%\Python\bin;%PATH%"
 chcp 65001 >nul
 setlocal
 set "REPO=%~dp0"
