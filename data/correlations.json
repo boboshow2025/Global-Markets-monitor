@@ -1,17 +1,17 @@
 {
  "schema": 2,
- "sig": "bg2|2026-12-11|2026-12-11|twse|2026-12-11|20261214",
- "generated_at": "2026-12-13T09:46:27+08:00",
+ "sig": "bg2|2026-12-11|2026-12-14|twse|2026-12-14|20261214",
+ "generated_at": "2026-12-14T18:30:33+08:00",
  "us_date": "2026-12-11",
- "tw_last_date": "2026-12-11",
- "tw_last_close": 36814.39,
- "tw_last_pct": -5.31,
- "fresh": true,
- "overall": "calm",
- "overall_text": "中性",
- "action": "照原計畫",
- "driver": "night",
- "z_used": 0.78,
+ "tw_last_date": "2026-12-14",
+ "tw_last_close": 37028.17,
+ "tw_last_pct": 0.58,
+ "fresh": false,
+ "overall": "up",
+ "overall_text": "偏多",
+ "action": "環境有利，可依計畫進場",
+ "driver": "sox",
+ "z_used": 1.06,
  "thresholds": {
   "watch": -1.0,
   "alert": -2.0,
@@ -26,7 +26,7 @@
    "pct": 4.24,
    "z": 1.06,
    "state": "up",
-   "used": false,
+   "used": true,
    "rule": "台股隔日報酬與費半隔夜漲跌的相關最高。z 分數＝今天的漲跌是近 60 日波動的幾倍。"
   },
   {
@@ -34,22 +34,22 @@
    "label": "台指期夜盤",
    "sub": "近月 202612",
    "value": 37301.0,
-   "pct": 2.13,
-   "z": 0.78,
-   "chg": 779.0,
+   "pct": null,
+   "z": null,
+   "chg": null,
    "ref": 36522.0,
-   "state": "calm",
-   "used": true,
+   "state": "unknown",
+   "used": false,
    "date": "20261214",
-   "stale": false,
-   "rule": "夜盤收在美股收盤之後，已經消化美股的影響，是開盤前最直接的指標。以台股近 60 日波動換算 z 分數。"
+   "stale": true,
+   "rule": "期交所開盤前公布的是更早一場夜盤（台股收盤前已結束），不能用來判斷今天，燈號改看費半。"
   }
  ],
  "flow": {
-  "date": "2026-12-11",
-  "net": -501.9,
-  "sum5": -1298.7,
-  "z": -0.21,
+  "date": "2026-12-14",
+  "net": 249.1,
+  "sum5": -942.6,
+  "z": 0.99,
   "night": {
    "date": "2026-12-14",
    "tx_net": 2024,
@@ -57,47 +57,47 @@
    "tx_short": 26175,
    "mtx_net": 1581,
    "net_equiv": 2419,
-   "fresh": true
+   "fresh": false
   },
   "fut": {
-   "date": "2026-12-11",
-   "net": -96653,
-   "long": 11818,
-   "short": 108471,
-   "chg": 3348,
-   "trade_net": 3386,
-   "prev_date": "2026-12-10",
-   "night_net": 1606,
-   "day_net": 1780
+   "date": "2026-12-14",
+   "net": -91932,
+   "long": 13603,
+   "short": 105535,
+   "chg": 4721,
+   "trade_net": 3451,
+   "prev_date": "2026-12-11",
+   "night_net": 2024,
+   "day_net": 1427
   }
  },
  "background": [
   {
    "key": "USDTWD",
    "label": "新台幣 5 日",
-   "value": 33.04,
-   "metric": 0.36,
+   "value": 33.07,
+   "metric": 0.09,
    "unit": "%",
-   "z": 0.07,
+   "z": -0.42,
    "state": "calm",
    "note": "美元/台幣；正值＝台幣貶值"
   },
   {
    "key": "DXY",
    "label": "美元指數 5 日",
-   "value": 105.51,
-   "metric": 0.58,
+   "value": 105.75,
+   "metric": 1.06,
    "unit": "%",
-   "z": 0.24,
+   "z": 1.08,
    "state": "calm"
   },
   {
    "key": "BRENT",
    "label": "布蘭特 5 日",
-   "value": 84.77,
-   "metric": -7.49,
+   "value": 84.41,
+   "metric": -6.1,
    "unit": "%",
-   "z": -1.09,
+   "z": -0.83,
    "state": "calm"
   },
   {
@@ -112,29 +112,29 @@
   {
    "key": "USDJPY",
    "label": "美元/日圓 5 日",
-   "value": 161.56,
-   "metric": 0.39,
+   "value": 161.91,
+   "metric": 0.73,
    "unit": "%",
-   "z": 0.1,
+   "z": 0.64,
    "state": "calm"
   },
   {
    "key": "SPREAD",
    "label": "布蘭特−WTI",
-   "value": 7.57,
-   "metric": 7.57,
+   "value": 5.97,
+   "metric": 5.97,
    "unit": "美元",
-   "z": -0.67,
+   "z": -1.31,
    "state": "calm"
   }
  ],
  "notes": [
-  "外資近 5 日累計賣超 1299 億，籌碼面偏弱。",
+  "外資近 5 日累計賣超 943 億，籌碼面偏弱。",
   "美股訊號雖不差，但外資持續撤出，不宜追高。",
-  "外資台指期淨空單減少 3,348 口，空方在回補。"
+  "外資台指期淨空單減少 4,721 口，空方在回補。"
  ],
  "backtest": {
-  "n": 469,
+  "n": 470,
   "start": "2025-01-30",
   "base": {
    "avg": 0.09,
@@ -171,17 +171,17 @@
    {
     "state": "up",
     "label": "偏多",
-    "n": 65,
-    "avg": 1.39,
-    "median": 1.36,
-    "down_pct": 22.0,
+    "n": 66,
+    "avg": 1.38,
+    "median": 1.35,
+    "down_pct": 21.0,
     "worse_than_1pct": 6.0
    }
   ]
  },
  "live": {
-  "n": 38,
-  "pending": 1,
+  "n": 39,
+  "pending": 0,
   "buckets": [
    {
     "state": "alert",
@@ -200,9 +200,9 @@
    {
     "state": "calm",
     "label": "中性",
-    "n": 26,
-    "avg": -0.95,
-    "down_pct": 58.0
+    "n": 27,
+    "avg": -0.89,
+    "down_pct": 56.0
    },
    {
     "state": "up",
@@ -216,8 +216,8 @@
    {
     "us_date": "2026-12-11",
     "state": "calm",
-    "target": null,
-    "ret": null
+    "target": "2026-12-14",
+    "ret": 0.58
    },
    {
     "us_date": "2026-12-10",
@@ -276,10 +276,6 @@
   ]
  },
  "rolling_corr": [
-  {
-   "d": "2025-11-21",
-   "v": 0.443
-  },
   {
    "d": "2025-11-24",
    "v": 0.424
@@ -1275,6 +1271,10 @@
   {
    "d": "2026-12-11",
    "v": 0.559
+  },
+  {
+   "d": "2026-12-14",
+   "v": 0.558
   }
  ]
 }
