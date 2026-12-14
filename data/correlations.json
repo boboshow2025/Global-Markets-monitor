@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sig": "bg2|2026-12-11|2026-12-14|twse|2026-12-14|20261214",
- "generated_at": "2026-12-14T18:30:33+08:00",
+ "sig": "bg2|2026-12-11|2026-12-14|twse|2026-12-14|-",
+ "generated_at": "2026-12-14T21:31:07+08:00",
  "us_date": "2026-12-11",
  "tw_last_date": "2026-12-14",
  "tw_last_close": 37028.17,
@@ -32,17 +32,17 @@
   {
    "key": "NIGHT",
    "label": "台指期夜盤",
-   "sub": "近月 202612",
-   "value": 37301.0,
+   "sub": "期交所",
+   "value": null,
    "pct": null,
    "z": null,
    "chg": null,
-   "ref": 36522.0,
+   "ref": null,
    "state": "unknown",
    "used": false,
-   "date": "20261214",
-   "stale": true,
-   "rule": "期交所開盤前公布的是更早一場夜盤（台股收盤前已結束），不能用來判斷今天，燈號改看費半。"
+   "date": null,
+   "stale": false,
+   "rule": "夜盤收在美股收盤之後，已經消化美股的影響，是開盤前最直接的指標。以台股近 60 日波動換算 z 分數。"
   }
  ],
  "flow": {
@@ -75,29 +75,29 @@
   {
    "key": "USDTWD",
    "label": "新台幣 5 日",
-   "value": 33.07,
-   "metric": 0.09,
+   "value": 33.03,
+   "metric": -0.01,
    "unit": "%",
-   "z": -0.42,
+   "z": -0.62,
    "state": "calm",
    "note": "美元/台幣；正值＝台幣貶值"
   },
   {
    "key": "DXY",
    "label": "美元指數 5 日",
-   "value": 105.75,
-   "metric": 1.06,
+   "value": 105.79,
+   "metric": 1.1,
    "unit": "%",
-   "z": 1.08,
+   "z": 1.15,
    "state": "calm"
   },
   {
    "key": "BRENT",
    "label": "布蘭特 5 日",
-   "value": 84.41,
-   "metric": -6.1,
+   "value": 85.42,
+   "metric": -4.97,
    "unit": "%",
-   "z": -0.83,
+   "z": -0.63,
    "state": "calm"
   },
   {
@@ -112,19 +112,19 @@
   {
    "key": "USDJPY",
    "label": "美元/日圓 5 日",
-   "value": 161.91,
-   "metric": 0.73,
+   "value": 161.84,
+   "metric": 0.68,
    "unit": "%",
-   "z": 0.64,
+   "z": 0.57,
    "state": "calm"
   },
   {
    "key": "SPREAD",
    "label": "布蘭特−WTI",
-   "value": 5.97,
-   "metric": 5.97,
+   "value": 7.63,
+   "metric": 7.63,
    "unit": "美元",
-   "z": -1.31,
+   "z": -0.71,
    "state": "calm"
   }
  ],
