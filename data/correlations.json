@@ -1,17 +1,17 @@
 {
  "schema": 2,
- "sig": "bg2|2026-12-16|2026-12-17|twse|2026-12-17|20261217",
- "generated_at": "2026-12-17T18:30:17+08:00",
- "us_date": "2026-12-16",
+ "sig": "bg2|2026-12-17|2026-12-17|twse|2026-12-17|20261218",
+ "generated_at": "2026-12-18T06:30:36+08:00",
+ "us_date": "2026-12-17",
  "tw_last_date": "2026-12-17",
  "tw_last_close": 38267.23,
  "tw_last_pct": 3.8,
- "fresh": false,
+ "fresh": true,
  "overall": "up",
  "overall_text": "偏多",
  "action": "環境有利，可依計畫進場",
- "driver": "sox",
- "z_used": 1.51,
+ "driver": "night",
+ "z_used": 1.41,
  "thresholds": {
   "watch": -1.0,
   "alert": -2.0,
@@ -21,28 +21,28 @@
   {
    "key": "SOX",
    "label": "費城半導體",
-   "sub": "美股 12/16 收盤",
-   "value": 9369.93,
-   "pct": 5.99,
-   "z": 1.51,
+   "sub": "美股 12/17 收盤",
+   "value": 10180.03,
+   "pct": 8.65,
+   "z": 2.09,
    "state": "up",
-   "used": true,
+   "used": false,
    "rule": "台股隔日報酬與費半隔夜漲跌的相關最高。z 分數＝今天的漲跌是近 60 日波動的幾倍。"
   },
   {
    "key": "NIGHT",
    "label": "台指期夜盤",
    "sub": "近月 202701",
-   "value": 37849.0,
-   "pct": null,
-   "z": null,
-   "chg": null,
-   "ref": 36914.0,
-   "state": "unknown",
-   "used": false,
-   "date": "20261217",
-   "stale": true,
-   "rule": "期交所開盤前公布的是更早一場夜盤（台股收盤前已結束），不能用來判斷今天，燈號改看費半。"
+   "value": 40075.0,
+   "pct": 3.99,
+   "z": 1.41,
+   "chg": 1538.0,
+   "ref": 38537.0,
+   "state": "up",
+   "used": true,
+   "date": "20261218",
+   "stale": false,
+   "rule": "夜盤收在美股收盤之後，已經消化美股的影響，是開盤前最直接的指標。以台股近 60 日波動換算 z 分數。"
   }
  ],
  "flow": {
@@ -51,13 +51,13 @@
   "sum5": -438.2,
   "z": 0.4,
   "night": {
-   "date": "2026-12-17",
-   "tx_net": -835,
-   "tx_long": 22776,
-   "tx_short": 23611,
-   "mtx_net": -2772,
-   "net_equiv": -1528,
-   "fresh": false
+   "date": "2026-12-18",
+   "tx_net": -862,
+   "tx_long": 21901,
+   "tx_short": 22763,
+   "mtx_net": 1038,
+   "net_equiv": -602,
+   "fresh": true
   },
   "fut": {
    "date": "2026-12-17",
@@ -76,62 +76,62 @@
    "key": "USDTWD",
    "label": "新台幣 5 日",
    "value": 33.1,
-   "metric": 0.3,
+   "metric": 0.32,
    "unit": "%",
-   "z": -0.05,
+   "z": -0.01,
    "state": "calm",
    "note": "美元/台幣；正值＝台幣貶值"
   },
   {
    "key": "DXY",
    "label": "美元指數 5 日",
-   "value": 106.26,
-   "metric": 0.56,
+   "value": 106.1,
+   "metric": 0.4,
    "unit": "%",
-   "z": 0.18,
+   "z": -0.08,
    "state": "calm"
   },
   {
    "key": "BRENT",
    "label": "布蘭特 5 日",
-   "value": 86.02,
-   "metric": -4.61,
+   "value": 87.46,
+   "metric": -3.02,
    "unit": "%",
-   "z": -0.56,
+   "z": -0.29,
    "state": "calm"
   },
   {
    "key": "US10Y",
    "label": "美10Y 單日",
-   "value": 4.89,
-   "metric": 5.6,
+   "value": 4.97,
+   "metric": 7.6,
    "unit": "bp",
-   "z": 0.99,
+   "z": 1.31,
    "state": "calm"
   },
   {
    "key": "USDJPY",
    "label": "美元/日圓 5 日",
-   "value": 161.95,
-   "metric": 0.53,
+   "value": 161.51,
+   "metric": 0.26,
    "unit": "%",
-   "z": 0.52,
+   "z": 0.02,
    "state": "calm"
   },
   {
    "key": "SPREAD",
    "label": "布蘭特−WTI",
-   "value": 6.66,
-   "metric": 6.66,
+   "value": 6.82,
+   "metric": 6.82,
    "unit": "美元",
-   "z": -1.22,
+   "z": -1.15,
    "state": "calm"
   }
  ],
  "notes": [],
  "backtest": {
-  "n": 470,
-  "start": "2025-02-04",
+  "n": 469,
+  "start": "2025-02-05",
   "base": {
    "avg": 0.11,
    "down_pct": 44.0
@@ -158,8 +158,8 @@
    {
     "state": "calm",
     "label": "中性",
-    "n": 324,
-    "avg": 0.27,
+    "n": 323,
+    "avg": 0.26,
     "median": 0.28,
     "down_pct": 40.0,
     "worse_than_1pct": 16.0
@@ -177,7 +177,7 @@
  },
  "live": {
   "n": 42,
-  "pending": 0,
+  "pending": 1,
   "buckets": [
    {
     "state": "alert",
@@ -209,6 +209,12 @@
    }
   ],
   "recent": [
+   {
+    "us_date": "2026-12-17",
+    "state": "up",
+    "target": null,
+    "ret": null
+   },
    {
     "us_date": "2026-12-16",
     "state": "calm",
@@ -262,12 +268,6 @@
     "state": "calm",
     "target": "2026-12-04",
     "ret": -2.57
-   },
-   {
-    "us_date": "2026-12-02",
-    "state": "calm",
-    "target": "2026-12-03",
-    "ret": 1.92
    }
   ]
  },
