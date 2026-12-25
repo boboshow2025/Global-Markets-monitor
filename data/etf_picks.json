@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-24T20:03",
+ "generated_at": "2026-12-25T20:11",
  "date": "2026-12-24",
  "n_etf": 28,
  "top_k": 10,
@@ -11,15 +11,15 @@
     "name": "世芯-KY",
     "rank": 16,
     "holders": 15,
-    "agg_w": 1.617,
+    "agg_w": 1.593,
     "bm_w": 0.0,
-    "over": 1.617,
+    "over": 1.593,
     "ret5": -7.92,
     "close": 4125.0,
     "vs_ma20": -1.45,
     "vs_ma60": 7.53,
     "market": "上市",
-    "mgr": 0.966,
+    "mgr": 2.616,
     "exits": null,
     "bigcuts": null
    },
@@ -28,15 +28,32 @@
     "name": "昇達科",
     "rank": 21,
     "holders": 13,
-    "agg_w": 1.399,
+    "agg_w": 1.394,
     "bm_w": 0.0,
-    "over": 1.399,
+    "over": 1.394,
     "ret5": -0.32,
     "close": 1550.0,
     "vs_ma20": -0.78,
     "vs_ma60": 7.32,
     "market": "上櫃",
     "mgr": 0.186,
+    "exits": null,
+    "bigcuts": null
+   },
+   {
+    "code": "3105.TW",
+    "name": "穩懋",
+    "rank": 22,
+    "holders": 13,
+    "agg_w": 1.181,
+    "bm_w": 0.0,
+    "over": 1.181,
+    "ret5": -8.21,
+    "close": 537.0,
+    "vs_ma20": -1.36,
+    "vs_ma60": 3.07,
+    "market": "上櫃",
+    "mgr": 0.269,
     "exits": null,
     "bigcuts": null
    }
@@ -47,15 +64,15 @@
     "name": "世芯-KY",
     "rank": 6,
     "holders": 15,
-    "agg_w": 1.617,
+    "agg_w": 1.593,
     "bm_w": 0.0,
-    "over": 1.617,
+    "over": 1.593,
     "ret5": -7.92,
     "close": 4125.0,
     "vs_ma20": -1.45,
     "vs_ma60": 7.53,
     "market": "上市",
-    "mgr": 0.966,
+    "mgr": 2.616,
     "exits": null,
     "bigcuts": null
    },
@@ -64,15 +81,32 @@
     "name": "昇達科",
     "rank": 7,
     "holders": 13,
-    "agg_w": 1.399,
+    "agg_w": 1.394,
     "bm_w": 0.0,
-    "over": 1.399,
+    "over": 1.394,
     "ret5": -0.32,
     "close": 1550.0,
     "vs_ma20": -0.78,
     "vs_ma60": 7.32,
     "market": "上櫃",
     "mgr": 0.186,
+    "exits": null,
+    "bigcuts": null
+   },
+   {
+    "code": "3105.TW",
+    "name": "穩懋",
+    "rank": 11,
+    "holders": 13,
+    "agg_w": 1.181,
+    "bm_w": 0.0,
+    "over": 1.181,
+    "ret5": -8.21,
+    "close": 537.0,
+    "vs_ma20": -1.36,
+    "vs_ma60": 3.07,
+    "market": "上櫃",
+    "mgr": 0.269,
     "exits": null,
     "bigcuts": null
    }
@@ -83,32 +117,49 @@
     "name": "世芯-KY",
     "rank": 11,
     "holders": 15,
-    "agg_w": 1.617,
+    "agg_w": 1.593,
     "bm_w": 0.0,
-    "over": 1.617,
+    "over": 1.593,
     "ret5": -7.92,
     "close": 4125.0,
     "vs_ma20": -1.45,
     "vs_ma60": 7.53,
     "market": "上市",
-    "mgr": 0.966,
+    "mgr": 2.616,
     "exits": null,
     "bigcuts": null
    },
    {
     "code": "3491.TW",
     "name": "昇達科",
-    "rank": 12,
+    "rank": 13,
     "holders": 13,
-    "agg_w": 1.399,
+    "agg_w": 1.394,
     "bm_w": 0.0,
-    "over": 1.399,
+    "over": 1.394,
     "ret5": -0.32,
     "close": 1550.0,
     "vs_ma20": -0.78,
     "vs_ma60": 7.32,
     "market": "上櫃",
     "mgr": 0.186,
+    "exits": null,
+    "bigcuts": null
+   },
+   {
+    "code": "3105.TW",
+    "name": "穩懋",
+    "rank": 17,
+    "holders": 13,
+    "agg_w": 1.181,
+    "bm_w": 0.0,
+    "over": 1.181,
+    "ret5": -8.21,
+    "close": 537.0,
+    "vs_ma20": -1.36,
+    "vs_ma60": 3.07,
+    "market": "上櫃",
+    "mgr": 0.269,
     "exits": null,
     "bigcuts": null
    }
@@ -119,9 +170,9 @@
     "name": "台積電",
     "rank": 1,
     "holders": 26,
-    "agg_w": 10.306,
+    "agg_w": 10.312,
     "bm_w": 60.26,
-    "over": -49.954,
+    "over": -49.948,
     "ret5": 1.44,
     "close": 2120.0,
     "vs_ma20": -1.12,
@@ -154,21 +205,24 @@
   "共識持股": {
    "in": [
     "3661.TW",
-    "3491.TW"
+    "3491.TW",
+    "3105.TW"
    ],
    "out": []
   },
   "高超配": {
    "in": [
     "3661.TW",
-    "3491.TW"
+    "3491.TW",
+    "3105.TW"
    ],
    "out": []
   },
   "合成權重": {
    "in": [
     "3661.TW",
-    "3491.TW"
+    "3491.TW",
+    "3105.TW"
    ],
    "out": []
   },
@@ -456,7 +510,7 @@
    "類別": "被動ETF",
    "名稱": "00701 國泰股利精選30",
    "期間報酬%": -0.32,
-   "最大回撤%": -13.0
+   "最大回撤%": -13.16
   },
   {
    "排名": 8,
@@ -498,7 +552,7 @@
    "類別": "被動ETF",
    "名稱": "0055 元大MSCI金融",
    "期間報酬%": -3.05,
-   "最大回撤%": -23.91
+   "最大回撤%": -23.95
   },
   {
    "排名": 14,
