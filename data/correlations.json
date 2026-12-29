@@ -1,17 +1,17 @@
 {
  "schema": 2,
- "sig": "bg2|2026-12-28|2026-12-29|twse|2026-12-29|20261229",
- "generated_at": "2026-12-29T18:30:20+08:00",
- "us_date": "2026-12-28",
+ "sig": "bg2|2026-12-29|2026-12-29|twse|2026-12-29|20261230",
+ "generated_at": "2026-12-30T06:30:12+08:00",
+ "us_date": "2026-12-29",
  "tw_last_date": "2026-12-29",
  "tw_last_close": 38774.44,
  "tw_last_pct": 2.39,
- "fresh": false,
+ "fresh": true,
  "overall": "calm",
  "overall_text": "中性",
  "action": "照原計畫",
- "driver": "sox",
- "z_used": 0.26,
+ "driver": "night",
+ "z_used": -0.33,
  "thresholds": {
   "watch": -1.0,
   "alert": -2.0,
@@ -21,28 +21,28 @@
   {
    "key": "SOX",
    "label": "費城半導體",
-   "sub": "美股 12/28 收盤",
-   "value": 9825.07,
-   "pct": 0.84,
-   "z": 0.26,
+   "sub": "美股 12/29 收盤",
+   "value": 9634.8,
+   "pct": -1.94,
+   "z": -0.35,
    "state": "calm",
-   "used": true,
+   "used": false,
    "rule": "台股隔日報酬與費半隔夜漲跌的相關最高。z 分數＝今天的漲跌是近 60 日波動的幾倍。"
   },
   {
    "key": "NIGHT",
    "label": "台指期夜盤",
    "sub": "近月 202701",
-   "value": 38627.0,
-   "pct": null,
-   "z": null,
-   "chg": null,
-   "ref": 37983.0,
-   "state": "unknown",
-   "used": false,
-   "date": "20261229",
-   "stale": true,
-   "rule": "期交所開盤前公布的是更早一場夜盤（台股收盤前已結束），不能用來判斷今天，燈號改看費半。"
+   "value": 38709.0,
+   "pct": -0.95,
+   "z": -0.33,
+   "chg": -370.0,
+   "ref": 39079.0,
+   "state": "calm",
+   "used": true,
+   "date": "20261230",
+   "stale": false,
+   "rule": "夜盤收在美股收盤之後，已經消化美股的影響，是開盤前最直接的指標。以台股近 60 日波動換算 z 分數。"
   }
  ],
  "flow": {
@@ -51,13 +51,13 @@
   "sum5": 438.4,
   "z": 0.95,
   "night": {
-   "date": "2026-12-29",
-   "tx_net": -1207,
-   "tx_long": 17192,
-   "tx_short": 18399,
-   "mtx_net": -4,
-   "net_equiv": -1208,
-   "fresh": false
+   "date": "2026-12-30",
+   "tx_net": 131,
+   "tx_long": 14018,
+   "tx_short": 13887,
+   "mtx_net": 724,
+   "net_equiv": 312,
+   "fresh": true
   },
   "fut": {
    "date": "2026-12-29",
@@ -75,56 +75,56 @@
   {
    "key": "USDTWD",
    "label": "新台幣 5 日",
-   "value": 33.03,
-   "metric": -0.23,
+   "value": 32.99,
+   "metric": -0.33,
    "unit": "%",
-   "z": -1.01,
+   "z": -1.21,
    "state": "calm",
    "note": "美元/台幣；正值＝台幣貶值"
   },
   {
    "key": "DXY",
    "label": "美元指數 5 日",
-   "value": 106.35,
-   "metric": 0.18,
+   "value": 106.78,
+   "metric": 0.58,
    "unit": "%",
-   "z": -0.34,
+   "z": 0.32,
    "state": "calm"
   },
   {
    "key": "BRENT",
    "label": "布蘭特 5 日",
-   "value": 88.89,
-   "metric": -1.9,
+   "value": 86.92,
+   "metric": -4.07,
    "unit": "%",
-   "z": -0.17,
+   "z": -0.51,
    "state": "calm"
   },
   {
    "key": "US10Y",
    "label": "美10Y 單日",
-   "value": 5.04,
-   "metric": 0.8,
+   "value": 5.06,
+   "metric": 2.8,
    "unit": "bp",
-   "z": 0.22,
+   "z": 0.57,
    "state": "calm"
   },
   {
    "key": "USDJPY",
    "label": "美元/日圓 5 日",
-   "value": 162.7,
+   "value": 162.69,
    "metric": 0.62,
    "unit": "%",
-   "z": 0.86,
+   "z": 0.85,
    "state": "calm"
   },
   {
    "key": "SPREAD",
    "label": "布蘭特−WTI",
-   "value": 7.97,
-   "metric": 7.97,
+   "value": 8.17,
+   "metric": 8.17,
    "unit": "美元",
-   "z": -0.62,
+   "z": -0.53,
    "state": "calm"
   }
  ],
@@ -179,7 +179,7 @@
  },
  "live": {
   "n": 49,
-  "pending": 0,
+  "pending": 1,
   "buckets": [
    {
     "state": "alert",
@@ -211,6 +211,12 @@
    }
   ],
   "recent": [
+   {
+    "us_date": "2026-12-29",
+    "state": "calm",
+    "target": null,
+    "ret": null
+   },
    {
     "us_date": "2026-12-28",
     "state": "calm",
@@ -264,12 +270,6 @@
     "state": "calm",
     "target": "2026-12-16",
     "ret": 2.12
-   },
-   {
-    "us_date": "2026-12-14",
-    "state": "calm",
-    "target": "2026-12-15",
-    "ret": -2.5
    }
   ]
  },
