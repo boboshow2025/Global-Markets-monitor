@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-31T17:19",
+ "generated_at": "2026-12-31T20:03",
  "date": "2026-12-31",
  "n_etf": 28,
  "top_k": 10,
@@ -11,15 +11,15 @@
     "name": "世芯-KY",
     "rank": 14,
     "holders": 15,
-    "agg_w": 1.354,
+    "agg_w": 1.362,
     "bm_w": 0.0,
-    "over": 1.354,
+    "over": 1.362,
     "ret5": -5.6,
     "close": 3965.0,
     "vs_ma20": -5.09,
     "vs_ma60": 3.23,
     "market": "上市",
-    "mgr": 6.154,
+    "mgr": 6.225,
     "exits": null,
     "bigcuts": null
    }
@@ -28,17 +28,17 @@
    {
     "code": "3661.TW",
     "name": "世芯-KY",
-    "rank": 8,
+    "rank": 7,
     "holders": 15,
-    "agg_w": 1.354,
+    "agg_w": 1.362,
     "bm_w": 0.0,
-    "over": 1.354,
+    "over": 1.362,
     "ret5": -5.6,
     "close": 3965.0,
     "vs_ma20": -5.09,
     "vs_ma60": 3.23,
     "market": "上市",
-    "mgr": 6.154,
+    "mgr": 6.225,
     "exits": null,
     "bigcuts": null
    },
@@ -47,15 +47,15 @@
     "name": "鈊象",
     "rank": 29,
     "holders": 7,
-    "agg_w": 0.34,
+    "agg_w": 0.339,
     "bm_w": 0.0,
-    "over": 0.34,
+    "over": 0.339,
     "ret5": -0.49,
     "close": 808.0,
     "vs_ma20": -0.18,
     "vs_ma60": 1.83,
     "market": "上櫃",
-    "mgr": 0.363,
+    "mgr": 0.442,
     "exits": null,
     "bigcuts": null
    }
@@ -64,17 +64,17 @@
    {
     "code": "3661.TW",
     "name": "世芯-KY",
-    "rank": 13,
+    "rank": 12,
     "holders": 15,
-    "agg_w": 1.354,
+    "agg_w": 1.362,
     "bm_w": 0.0,
-    "over": 1.354,
+    "over": 1.362,
     "ret5": -5.6,
     "close": 3965.0,
     "vs_ma20": -5.09,
     "vs_ma60": 3.23,
     "market": "上市",
-    "mgr": 6.154,
+    "mgr": 6.225,
     "exits": null,
     "bigcuts": null
    }
@@ -84,35 +84,35 @@
     "code": "3231.TW",
     "name": "緯創",
     "rank": 1,
-    "holders": 11,
-    "agg_w": 0.402,
+    "holders": 10,
+    "agg_w": 0.4,
     "bm_w": 0.55,
-    "over": -0.148,
+    "over": -0.15,
     "ret5": 4.88,
     "close": 150.5,
     "vs_ma20": -0.31,
     "vs_ma60": -9.66,
     "market": "上市",
-    "mgr": -2.243,
-    "exits": 0,
-    "bigcuts": 1
+    "mgr": -4.214,
+    "exits": 1,
+    "bigcuts": 0
    },
    {
-    "code": "3491.TW",
-    "name": "昇達科",
+    "code": "2542.TW",
+    "name": "興富發",
     "rank": 2,
-    "holders": 13,
-    "agg_w": 1.097,
+    "holders": 2,
+    "agg_w": 0.145,
     "bm_w": 0.0,
-    "over": 1.097,
-    "ret5": 0.33,
-    "close": 1530.0,
-    "vs_ma20": -0.65,
-    "vs_ma60": 6.05,
-    "market": "上櫃",
-    "mgr": -0.038,
+    "over": 0.145,
+    "ret5": -2.93,
+    "close": 36.5,
+    "vs_ma20": -4.56,
+    "vs_ma60": -5.09,
+    "market": "上市",
+    "mgr": -0.766,
     "exits": 0,
-    "bigcuts": 0
+    "bigcuts": 1
    }
   ]
  },
@@ -138,7 +138,7 @@
   },
   "減碼名單": {
    "in": [
-    "3491.TW"
+    "2542.TW"
    ],
    "out": [
     "2344.TW",
@@ -273,7 +273,8 @@
   "3491.TW": "昇達科",
   "2327.TW": "國巨",
   "3264.TW": "欣銓",
-  "4904.TW": "遠傳"
+  "4904.TW": "遠傳",
+  "2542.TW": "興富發"
  },
  "bench": {
   "0050": -16.14,
